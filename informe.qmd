@@ -100,4 +100,7 @@ Para repetir este informe en otro computador: abrir `TallerELSOC.Rproj`, ejecuta
 sessionInfo()
 ```
 
+## 6. Repetido en otro computador
+
+La persona que repitió este informe es Camila Chomali,  con el sistema operativo Windows 11 x64 y la versión de de R 4.6.1 2026-06-24 ucrt. Al comparar los resultados con la versión original, se obtuvieron exactamente los mismos porcentajes y gráficos. Para lograrlo, se clonó el repositorio en una nueva rama seccion-6, se ejecutó renv::restore() para instalar las mismas versiones de los paquetes del proyecto y se renderizó el archivo informe.qmd en RStudio sin inconvenientes.
 
